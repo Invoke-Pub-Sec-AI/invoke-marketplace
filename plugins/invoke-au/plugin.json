@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "invoke-au",
+  "version": "0.1.0",
+  "description": "Project navigation for the Air University workbench, workspace, and transcript workflows.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Air University",
+        "shortDescription": "Find the Air University repository and workflow for the task",
+        "category": "Developer Tools"
+      }
+    }
+  }
+}
