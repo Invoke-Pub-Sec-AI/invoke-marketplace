@@ -6,13 +6,13 @@ A repo-scoped Codex marketplace with separate options for related workflows.
 | --- | --- |
 | **Git Workflows** (`invoke-git-workflows`) | [Review a PR with Codex](plugins/invoke-git-workflows/skills/codex-pr-review/SKILL.md) and [Summarize a pull request](plugins/invoke-git-workflows/skills/summarize-pull-request/SKILL.md). |
 | **Marketplace Maintenance** (`invoke-skills`) | [Invoke Marketplace](plugins/invoke-skills/skills/invoke-marketplace/SKILL.md), for adding and updating packages in this catalog. |
+| **Agentic Auditor** (`invoke-aa`) | [AA project and research workflows](plugins/invoke-aa/skills/aa-project/SKILL.md). |
 
 ## Install and use the skill groups
 
 Open this repository in the ChatGPT desktop app. Restart the app to discover
 the marketplace, then open **Plugins**, select **Invoke Marketplace**, and
-install **Git Workflows** or **Marketplace Maintenance** as needed. Start a new
-chat in this project and select the group for your task.
+install the plugin for your task. Start a new chat and select that plugin.
 
 To make the marketplace available outside this repository, run this command
 from the repository root:
@@ -20,6 +20,7 @@ from the repository root:
 ```sh
 codex plugin marketplace add .
 codex plugin add invoke-git-workflows@invoke-marketplace
+codex plugin add invoke-aa@invoke-marketplace
 # Optional marketplace maintenance
 codex plugin add invoke-skills@invoke-marketplace
 ```
