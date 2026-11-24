@@ -7,6 +7,7 @@ A repo-scoped Codex marketplace with separate options for related workflows.
 | **Git Workflows** (`invoke-git-workflows`) | [Review a PR with Codex](plugins/invoke-git-workflows/skills/codex-pr-review/SKILL.md) and [Summarize a pull request](plugins/invoke-git-workflows/skills/summarize-pull-request/SKILL.md). |
 | **Marketplace Maintenance** (`invoke-skills`) | [Invoke Marketplace](plugins/invoke-skills/skills/invoke-marketplace/SKILL.md), for adding and updating packages in this catalog. |
 | **Agentic Auditor** (`invoke-aa`) | [AA project and research workflows](plugins/invoke-aa/skills/aa-project/SKILL.md). |
+| **Air University** (`invoke-au`) | [AU project guidance](plugins/invoke-au/skills/au-project/SKILL.md). |
 
 ## Install and use the skill groups
 
@@ -21,6 +22,7 @@ from the repository root:
 codex plugin marketplace add .
 codex plugin add invoke-git-workflows@invoke-marketplace
 codex plugin add invoke-aa@invoke-marketplace
+codex plugin add invoke-au@invoke-marketplace
 # Optional marketplace maintenance
 codex plugin add invoke-skills@invoke-marketplace
 ```
