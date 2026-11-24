@@ -1,13 +1,13 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "invoke-git-workflows",
-  "version": "0.1.0",
-  "description": "Review GitHub pull requests with Codex and summarize pull requests or local branch changes.",
+  "version": "0.1.1",
+  "description": "Create focused branches and commits, and review or summarize pull requests.",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Git Workflows",
-        "shortDescription": "Review and summarize PRs",
+        "shortDescription": "Branch, commit, review, and summarize",
         "category": "Developer Tools"
       }
     }
