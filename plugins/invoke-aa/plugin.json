@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "invoke-aa",
+  "version": "0.1.0",
+  "description": "Project navigation and research worker guidance for Agentic Auditor.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Agentic Auditor",
+        "shortDescription": "Navigate Agentic Auditor and its research workflows",
+        "category": "Developer Tools"
+      }
+    }
+  }
+}
