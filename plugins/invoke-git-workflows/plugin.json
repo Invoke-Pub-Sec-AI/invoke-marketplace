@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "invoke-git-workflows",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Create focused branches and commits, and review or summarize pull requests.",
   "extensions": {
     "com.openai": {
