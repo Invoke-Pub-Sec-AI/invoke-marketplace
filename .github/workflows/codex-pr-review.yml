@@ -35,7 +35,8 @@ jobs:
     needs: check-target
     if: needs.check-target.outputs.eligible == 'true'
     concurrency:
-      group: codex-pr-review-${{ github.event.pull_request.number }}
+      # A delayed eligibility check for an older revision must not cancel the current review.
+      group: codex-pr-review-${{ github.event.pull_request.number }}-${{ github.event.pull_request.base.sha }}-${{ github.event.pull_request.head.sha }}
       cancel-in-progress: true
     runs-on: ubuntu-latest
     timeout-minutes: 10
