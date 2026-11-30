@@ -4,7 +4,7 @@ A repo-scoped Codex marketplace with separate options for related workflows.
 
 | Codex option | Included skills |
 | --- | --- |
-| **Git Workflows** (`invoke-git-workflows`) | [Branches, commits, and PRs](plugins/invoke-git-workflows/skills/git-workflow/SKILL.md), [Review a PR with Codex](plugins/invoke-git-workflows/skills/codex-pr-review/SKILL.md) and [Summarize a pull request](plugins/invoke-git-workflows/skills/summarize-pull-request/SKILL.md). |
+| **Git Workflows** (`invoke-git-workflows`) | [Branches, commits, and PRs](plugins/invoke-git-workflows/skills/git-workflow/SKILL.md) and [Summarize a pull request](plugins/invoke-git-workflows/skills/summarize-pull-request/SKILL.md). |
 | **Marketplace Maintenance** (`invoke-skills`) | [Invoke Marketplace](plugins/invoke-skills/skills/invoke-marketplace/SKILL.md), for adding and updating packages in this catalog. |
 | **Agentic Auditor** (`invoke-aa`) | [AA project and research workflows](plugins/invoke-aa/skills/aa-project/SKILL.md). |
 | **Air University** (`invoke-au`) | [AU project guidance](plugins/invoke-au/skills/au-project/SKILL.md). |
@@ -46,8 +46,8 @@ Codex chat.
 
 Existing **Invoke Skills** installs now appear as **Marketplace Maintenance**,
 retaining the `invoke-skills` plugin ID. Refresh that plugin to replace its old
-bundled copy, and install **Git Workflows** separately to continue using PR
-review and summaries. Refreshing the old plugin alone does not install the new
+bundled copy, and install **Git Workflows** separately to continue using Git workflows
+and PR summaries. Refreshing the old plugin alone does not install the new
 group.
 
 ## Add a skill or plugin
@@ -63,25 +63,22 @@ to the package path relative to the repository root, starting with `./`.
 See [OpenAI's plugin packaging guide](https://developers.openai.com/plugins/build/plugins)
 for the manifest and marketplace formats.
 
-## Review a PR with Codex
+## Automated pull request review
 
-In Codex, ask `@Git Workflows` to use `codex-pr-review` on a GitHub PR URL.
-The skill uses your signed-in Codex CLI. It can post inline findings through a
-connected GitHub tool or directly with `GH_TOKEN` or `GITHUB_TOKEN` that has
-pull request write access. For GitHub App installation tokens, pass the
-app's bot login with `--reviewer-login`. Use `--preview` for a review without
-posting.
+Workspace administrators can use the PR review plugin from the private Invoke
+Admin Marketplace. The Git Workflows plugin provides branch and commit guidance
+and PR summaries.
 
-The [GitHub Actions hook](.github/workflows/codex-pr-review.yml) runs the same
+The [GitHub Actions hook](.github/workflows/codex-pr-review.yml) runs the repository
 reviewer on new and updated non-draft PRs targeting the default branch from
 branches in this repository. It runs the reviewer from the trusted base
 revision. The hook must be on the default branch and the repository must have
 an `OPENAI_API_KEY` Actions secret.
-For an existing PR, use the skill locally or rerun its review job. Each run
+For an existing PR, rerun its review job when available. Each run
 sends the PR title, description, and complete textual patches to Codex. GitHub
 receives inline comments only for findings that resolve to changed lines.
 
-The [review prompt](plugins/invoke-git-workflows/skills/codex-pr-review/references/review-prompt.md)
+The [review prompt](.github/codex-pr-review/references/review-prompt.md)
 asks Codex to verify a concrete regression and its impact before reporting it.
 The runner uses structured output and validates diff anchors before posting.
 [Codex review guidance](https://developers.openai.com/blog/custom-code-review-rules-for-codex)
