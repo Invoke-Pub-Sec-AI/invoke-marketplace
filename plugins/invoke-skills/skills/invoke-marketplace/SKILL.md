@@ -9,7 +9,8 @@ Find the marketplace repository and read `.agents/plugins/marketplace.json`.
 It should have the name `invoke-marketplace`. Use the repository root to
 resolve each catalog entry's relative source path.
 
-- Give each workflow its own plugin, with one skill at
+- Keep all Agentic Auditor workflows in the AA skill and its references.
+  For other independently installable skills, use a plugin with one skill at
   `plugins/<plugin-name>/skills/<skill-name>/SKILL.md`. Match the skill name
   to its directory and keep its scripts and references alongside it.
 - For a separate plugin, put its package in `plugins/<plugin-name>/`. Use a

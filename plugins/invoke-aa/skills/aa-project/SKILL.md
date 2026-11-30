@@ -1,6 +1,6 @@
 ---
 name: aa-project
-description: Route Agentic Auditor (AA) tasks to the PBC workbench, research worker, SME review app, or Lab. Use when reviewing a returned package, changing a project workflow, or identifying the worker version.
+description: Use for Agentic Auditor (AA) project routing, research operations, evidence intake, metadata extraction, adversarial and disclosure reviews, and summary release.
 ---
 
 # Agentic Auditor
@@ -17,14 +17,14 @@ Match the artifact in the request to its owner. Read the instructions in the sel
 
 ## Identify the research worker
 
-The current **PDF worker** has `src/agents.py`, `src/pii_worker.py`, `src/summarize.py` and `src/metadata.py`. It renders completed PBC and KSD results as PDFs. PBC processing is name-only. KSD summaries receive cleanup and source-aware final review, and document evidence also feeds private metadata research. Completed PDFs, failed candidates, the metadata catalog and optional review records have separate destinations. See the standalone AA Research Operations skill for discovery, verification and safe startup. The root launcher can install dependencies and start a run if invoked for help.
+The current **PDF worker** has `src/agents.py`, `src/pii_worker.py`, `src/summarize.py` and `src/metadata.py`. It renders completed PBC and KSD results as PDFs. PBC processing is name-only. KSD summaries receive cleanup and source-aware final review, and document evidence also feeds private metadata research. Completed PDFs, failed candidates, the metadata catalog and optional review records have separate destinations. See [AA research operations](references/research-operations.md) for discovery, verification and safe startup. The root launcher can install dependencies and start a run if invoked for help.
 
-The **legacy graph worker** has `src/cli.py`, `src/sources.py`, and `src/research_release.py`. Read the parser and configuration in the exact packaged revision. Revisions share these modules and can differ in settings, flags and return formats. Use its specialist skills for graph artifacts:
+The **legacy graph worker** has `src/cli.py`, `src/sources.py`, and `src/research_release.py`. Read the parser and configuration in the exact packaged revision. Revisions share these modules and can differ in settings, flags and return formats. Use the following guides for graph artifacts:
 
-- `aa-evidence-intake` for input selection, extraction coverage, and handling review.
-- `aa-metadata-extraction` for field and system metadata.
-- `aa-adversarial-review` for challenging a research claim or orchestration plan.
-- `aa-disclosure-review` for pseudonymization and private lookup review.
-- `aa-summary-release` for the reviewed JSON return and its release checks.
+- [evidence intake](references/evidence-intake.md) for input selection, extraction coverage, and handling review.
+- [metadata extraction](references/metadata-extraction.md) for field and system metadata.
+- [adversarial review](references/adversarial-review.md) for challenging a research claim or orchestration plan.
+- [disclosure review](references/disclosure-review.md) for pseudonymization and private lookup review.
+- [summary release](references/summary-release.md) for the reviewed JSON return and its release checks.
 
 Use synthetic fixtures for local round trips. Keep source materials and private lookups in the workspace approved for them. Verify the selected worker's output contract before treating an artifact as eligible for transfer.

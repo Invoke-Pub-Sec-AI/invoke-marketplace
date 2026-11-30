@@ -1,18 +1,13 @@
----
-name: aa-summary-release
-description: Prepare, validate, pack, or unpack a legacy AA graph worker summary under its reviewed JSON return contract and exact-byte authorization.
----
-
 # AA summary release
 
 Produce or validate the requested summary artifact through the worker's existing
-release path. Read [the target workflow](references/target-workflow.md) before
+release path. Read [the target workflow](target-workflow.md) before
 using an AA draft, archive or CLI; it explains repository discovery and the current
 contract checkpoints.
 
 ## Check the worker version
 
-Use the parser, settings, and artifact contracts from the exact legacy revision selected for the task. Read `main.py` and `src/cli.py` as source before running commands. The newer PDF launcher starts processing when invoked, even for interface discovery. See the standalone Agentic Auditor skill for that worker.
+Use the parser, settings, and artifact contracts from the exact legacy revision selected for the task. Read `main.py` and `src/cli.py` as source before running commands. The newer PDF launcher starts processing when invoked, even for interface discovery. See [Agentic Auditor](../SKILL.md) for that worker.
 
 ## Bind release to the reviewed graph
 

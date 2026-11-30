@@ -1,15 +1,10 @@
----
-name: aa-evidence-intake
-description: Check PBC workbooks and KSD evidence for the legacy AA graph worker. Use for input selection, extraction coverage, and review of source associations.
----
-
 # AA evidence intake
 
 Establish exactly which source records the metadata worker can inspect, what extraction omits and whether that exact snapshot has the required input-handling review. Inspection and local pattern checks do not certify absence of PII/PHI or authorize export.
 
 ## Check the worker version
 
-Use the parser, settings, and artifact contracts from the exact legacy revision selected for the task. Read `main.py` and `src/cli.py` as source before running commands. The newer PDF launcher starts processing when invoked, even for interface discovery. See the standalone Agentic Auditor skill for that worker.
+Use the parser, settings, and artifact contracts from the exact legacy revision selected for the task. Read `main.py` and `src/cli.py` as source before running commands. The newer PDF launcher starts processing when invoked, even for interface discovery. See [Agentic Auditor](../SKILL.md) for that worker.
 
 ## Resolve the maintained intake contract
 

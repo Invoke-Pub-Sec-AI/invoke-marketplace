@@ -1,15 +1,10 @@
----
-name: aa-research-operations
-description: Identify, set up and diagnose the current AA PDF worker or the legacy PBC/KSD graph worker in its approved target environment.
----
-
 # AA research operations
 
 Operate the Python worker while preserving its reviewed input snapshot, durable task state and private output boundary. A completed research run prepares proposals; it does not establish metadata accuracy or authorize export.
 
 ## Check the worker version
 
-Use the parser, settings, and artifact contracts from the exact legacy revision selected for the task. Read `main.py` and `src/cli.py` as source before running commands. A checkout with the current PDF modules uses the path below. JavaScript, shell and notebook wrappers do not establish the worker version. See the standalone Agentic Auditor skill for routing.
+Use the parser, settings, and artifact contracts from the exact legacy revision selected for the task. Read `main.py` and `src/cli.py` as source before running commands. A checkout with the current PDF modules uses the path below. JavaScript, shell and notebook wrappers do not establish the worker version. See [Agentic Auditor](../SKILL.md) for routing.
 
 ## Current PDF worker
 
@@ -30,7 +25,7 @@ Determine where execution is authorized and accessible. A local Codex checkout o
 
 1. Verify Python compatibility and the complete `requirements.txt` in the selected runtime. Required imports are direct; a missing library must be corrected through the target's approved package process. Use its supplied package inventory and approved wheel source when applicable. Do not substitute a newly discovered library or treat a package catalog as proof of active-compute installation.
 2. Read the settings initialization in the selected revision’s `main.py`. For example, one graph revision reads `genai_model_name`, while a later revision reads `OPENAI_MODEL`. Match input paths, output directory, provider, and secret names to that same file. Supply the secret through the target’s configured mechanism.
-3. Inspect and preflight the exact selected inputs before inference; both checks may run offline with handling review still pending and make zero model calls. Require applicable exact-input declarations only before inference. Use `$aa-evidence-intake` for source selection, extraction gaps, supplied associations and exact-input review. Recording the no-PII/PHI and approved service-handling declarations requires the authorized reviewer's actual assertions for that snapshot; a request to run is not itself those assertions.
+3. Inspect and preflight the exact selected inputs before inference; both checks may run offline with handling review still pending and make zero model calls. Require applicable exact-input declarations only before inference. Use [evidence intake](evidence-intake.md) for source selection, extraction gaps, supplied associations and exact-input review. Recording the no-PII/PHI and approved service-handling declarations requires the authorized reviewer's actual assertions for that snapshot; a request to run is not itself those assertions.
 4. Invoke the `run` command identified in that revision’s parser with a fresh output directory. Inspect its JSON receipt and private artifacts to establish the outcome. Missing configuration and unapproved inputs can initialize artifacts with zero model calls; distinguish that state from completed research.
 
 Setup is complete when the intended runtime imports its approved dependencies, the target configuration is resolved without exposing credentials, and preflight identifies the intended population with its review state explicit. Pending declarations do not block offline setup or preflight; they block inference. A run is complete only to the extent recorded by its authoritative receipts; disclose partial, withheld and skipped work.

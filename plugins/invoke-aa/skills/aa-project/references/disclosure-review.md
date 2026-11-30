@@ -1,8 +1,3 @@
----
-name: aa-disclosure-review
-description: Review and pseudonymize summaries from the legacy AA graph worker while preserving stable entity keys, private lookups, and research fidelity.
----
-
 # AA disclosure review
 
 Produce a faithful summary candidate with stable opaque identities and a private
@@ -19,12 +14,12 @@ Output pseudonymization does not change source admission requirements or
 authorize movement of source-bearing material.
 
 For an existing AA run or worker implementation, first read
-[the worker contract](references/worker-contract.md) to locate the current
+[the worker contract](worker-contract.md) to locate the current
 repository and the validators relevant to the requested operation.
 
 ## Check the worker version
 
-Use the parser, settings, and artifact contracts from the exact legacy revision selected for the task. Read `main.py` and `src/cli.py` as source before running commands. The newer PDF launcher starts processing when invoked, even for interface discovery. See the standalone Agentic Auditor skill for that worker.
+Use the parser, settings, and artifact contracts from the exact legacy revision selected for the task. Read `main.py` and `src/cli.py` as source before running commands. The newer PDF launcher starts processing when invoked, even for interface discovery. See [Agentic Auditor](../SKILL.md) for that worker.
 
 ## Review and preserve identity
 

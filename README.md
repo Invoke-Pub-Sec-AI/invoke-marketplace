@@ -9,21 +9,13 @@ Each shared skill has its own install option in **Plugins → Invoke Marketplace
 | [Git Workflows](plugins/invoke-git-workflows/skills/git-workflow/SKILL.md) | `invoke-git-workflows` |
 | [Summarize a Pull Request](plugins/invoke-summarize-pull-request/skills/summarize-pull-request/SKILL.md) | `invoke-summarize-pull-request` |
 | [Invoke CRM](plugins/invoke-crm/skills/invoke-crm-tasks/SKILL.md) | `invoke-crm` |
-| [AA Adversarial Review](plugins/invoke-aa-adversarial-review/skills/aa-adversarial-review/SKILL.md) | `invoke-aa-adversarial-review` |
-| [AA Disclosure Review](plugins/invoke-aa-disclosure-review/skills/aa-disclosure-review/SKILL.md) | `invoke-aa-disclosure-review` |
-| [AA Evidence Intake](plugins/invoke-aa-evidence-intake/skills/aa-evidence-intake/SKILL.md) | `invoke-aa-evidence-intake` |
-| [AA Metadata Extraction](plugins/invoke-aa-metadata-extraction/skills/aa-metadata-extraction/SKILL.md) | `invoke-aa-metadata-extraction` |
 | [Agentic Auditor](plugins/invoke-aa/skills/aa-project/SKILL.md) | `invoke-aa` |
-| [AA Research Operations](plugins/invoke-aa-research-operations/skills/aa-research-operations/SKILL.md) | `invoke-aa-research-operations` |
-| [AA Summary Release](plugins/invoke-aa-summary-release/skills/aa-summary-release/SKILL.md) | `invoke-aa-summary-release` |
 | [Air University](plugins/invoke-au/skills/au-project/SKILL.md) | `invoke-au` |
 | [Git and GitHub Preferences](plugins/invoke-coding-preferences/skills/coding-git-preferences/SKILL.md) | `invoke-coding-preferences` |
 
 ## Install or update a skill
 
-Select a skill from the workspace catalog and install it. Existing users of
-Git Workflows or Agentic Auditor can refresh those plugins and select any PR
-or AA specialist skills they also want. Invoke CRM uses the workspace's
+Select a skill from the workspace catalog and install it. Install or refresh **Agentic Auditor** for all AA workflows, including metadata extraction. Invoke CRM uses the workspace's
 approved CRM connection.
 
 For a local checkout, register the repository and install the desired plugin

@@ -1,8 +1,3 @@
----
-name: aa-adversarial-review
-description: Challenge claims and orchestration plans in the legacy AA PBC/KSD graph worker using independent evidence, coverage checks, and recorded objections.
----
-
 # AA adversarial review
 
 Try to falsify the candidate or plan within the user's authorized scope. Preserve concise observations, evidence and decisions; do not request private chain-of-thought. A critique assesses support and workflow readiness, not independent accuracy certification or permission to export.

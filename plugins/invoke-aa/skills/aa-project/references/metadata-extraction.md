@@ -1,8 +1,3 @@
----
-name: aa-metadata-extraction
-description: Extract evidence-grounded PBC requirements and KSD schema metadata for the legacy AA graph worker, including field meanings and system roles.
----
-
 # AA metadata extraction
 
 Produce a useful document/field catalog while distinguishing inspected facts, inference and missing definitions. Follow the user's selected sources, output format and existing authorization; this skill does not authorize model submissions, external writes or export.
@@ -11,7 +6,7 @@ These are Codex instructions, separate from the worker's model roles. Use fictio
 
 ## Check the worker version
 
-Use the parser, settings, and artifact contracts from the exact legacy revision selected for the task. Read `main.py` and `src/cli.py` as source before running commands. The newer PDF launcher starts processing when invoked, even for interface discovery. See the standalone Agentic Auditor skill for that worker.
+Use the parser, settings, and artifact contracts from the exact legacy revision selected for the task. Read `main.py` and `src/cli.py` as source before running commands. The newer PDF launcher starts processing when invoked, even for interface discovery. See [Agentic Auditor](../SKILL.md) for that worker.
 
 ## Ground the catalog
 
