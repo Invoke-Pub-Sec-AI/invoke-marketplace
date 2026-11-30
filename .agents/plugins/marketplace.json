@@ -29,18 +29,6 @@
       "category": "Developer Tools"
     },
     {
-      "name": "invoke-crm",
-      "source": {
-        "source": "local",
-        "path": "./plugins/invoke-crm"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Productivity"
-    },
-    {
       "name": "invoke-aa",
       "source": {
         "source": "local",

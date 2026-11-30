@@ -6,14 +6,12 @@ Shared plugins are available in **Plugins → Invoke Marketplace**.
 | --- | --- |
 | [Marketplace Maintenance](plugins/invoke-skills/skills/invoke-marketplace/SKILL.md) | `invoke-skills` |
 | [Git](plugins/invoke-git-workflows/skills/git-workflow/SKILL.md) | `invoke-git-workflows` |
-| [Invoke CRM](plugins/invoke-crm/skills/invoke-crm-tasks/SKILL.md) | `invoke-crm` |
 | [Agentic Auditor](plugins/invoke-aa/skills/aa-project/SKILL.md) | `invoke-aa` |
 | [Air University](plugins/invoke-au/skills/au-project/SKILL.md) | `invoke-au` |
 
 ## Install or update a skill
 
-Install **Git** for Git workflows, Git preferences, PR summaries, and the original PR reviewer. Select a plugin from the workspace catalog and install it. Install or refresh **Agentic Auditor** for all AA workflows, including metadata extraction. Invoke CRM uses the workspace's
-approved CRM connection.
+Install **Git** for Git workflows, Git preferences, PR summaries, and the original PR reviewer. Select a plugin from the workspace catalog and install it. Install or refresh **Agentic Auditor** for all AA workflows, including metadata extraction.
 
 For a local checkout, register the repository and install the desired plugin
 by ID. For example, to install the original PR review bot, run:
