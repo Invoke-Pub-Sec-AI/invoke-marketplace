@@ -1,13 +1,13 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "invoke-git-workflows",
-  "version": "0.2.0",
-  "description": "Use when choosing a Git feature branch, splitting work into small commits or pull requests, or reviewing what a branch would submit.",
+  "version": "0.3.0",
+  "description": "Git workflows and preferences, pull request summaries, and the original Codex PR reviewer.",
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Git Workflows",
-        "shortDescription": "Plan branches, commits, and pull requests",
+        "displayName": "Git",
+        "shortDescription": "Plan Git changes, summarize PRs, and review code",
         "category": "Developer Tools"
       }
     }

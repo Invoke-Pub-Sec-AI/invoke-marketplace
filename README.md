@@ -1,21 +1,18 @@
 # Invoke Marketplace
 
-Each shared skill has its own install option in **Plugins → Invoke Marketplace**.
+Shared plugins are available in **Plugins → Invoke Marketplace**.
 
 | Skill | Plugin ID |
 | --- | --- |
 | [Marketplace Maintenance](plugins/invoke-skills/skills/invoke-marketplace/SKILL.md) | `invoke-skills` |
-| [Codex PR Review](plugins/invoke-codex-pr-review/skills/codex-pr-review/SKILL.md) | `invoke-codex-pr-review` |
-| [Git Workflows](plugins/invoke-git-workflows/skills/git-workflow/SKILL.md) | `invoke-git-workflows` |
-| [Summarize a Pull Request](plugins/invoke-summarize-pull-request/skills/summarize-pull-request/SKILL.md) | `invoke-summarize-pull-request` |
+| [Git](plugins/invoke-git-workflows/skills/git-workflow/SKILL.md) | `invoke-git-workflows` |
 | [Invoke CRM](plugins/invoke-crm/skills/invoke-crm-tasks/SKILL.md) | `invoke-crm` |
 | [Agentic Auditor](plugins/invoke-aa/skills/aa-project/SKILL.md) | `invoke-aa` |
 | [Air University](plugins/invoke-au/skills/au-project/SKILL.md) | `invoke-au` |
-| [Git and GitHub Preferences](plugins/invoke-coding-preferences/skills/coding-git-preferences/SKILL.md) | `invoke-coding-preferences` |
 
 ## Install or update a skill
 
-Select a skill from the workspace catalog and install it. Install or refresh **Agentic Auditor** for all AA workflows, including metadata extraction. Invoke CRM uses the workspace's
+Install **Git** for Git workflows, Git preferences, PR summaries, and the original PR reviewer. Select a plugin from the workspace catalog and install it. Install or refresh **Agentic Auditor** for all AA workflows, including metadata extraction. Invoke CRM uses the workspace's
 approved CRM connection.
 
 For a local checkout, register the repository and install the desired plugin
@@ -23,7 +20,7 @@ by ID. For example, to install the original PR review bot, run:
 
 ```sh
 codex plugin marketplace add .
-codex plugin add invoke-codex-pr-review@invoke-marketplace
+codex plugin add invoke-git-workflows@invoke-marketplace
 ```
 
 ## Maintain the catalog
@@ -35,7 +32,7 @@ root on the main branch from the workspace Admin Console.
 
 ## Review a PR with Codex
 
-In Codex, ask `@Codex PR Review` to use `codex-pr-review` on a GitHub PR URL.
+In Codex, ask `@Git` to use `codex-pr-review` on a GitHub PR URL.
 The skill uses your signed-in Codex CLI. It can post inline findings through a
 connected GitHub tool or directly with `GH_TOKEN` or `GITHUB_TOKEN` that has
 pull request write access. For GitHub App installation tokens, pass the
@@ -51,7 +48,7 @@ For an existing PR, use the skill locally or rerun its review job. Each run
 sends the PR title, description, and complete textual patches to Codex. GitHub
 receives inline comments only for findings that resolve to changed lines.
 
-The [review prompt](plugins/invoke-codex-pr-review/skills/codex-pr-review/references/review-prompt.md)
+The [review prompt](plugins/invoke-git-workflows/skills/codex-pr-review/references/review-prompt.md)
 asks Codex to verify a concrete regression and its impact before reporting it.
 The runner uses structured output and validates diff anchors before posting.
 [Codex review guidance](https://developers.openai.com/blog/custom-code-review-rules-for-codex)

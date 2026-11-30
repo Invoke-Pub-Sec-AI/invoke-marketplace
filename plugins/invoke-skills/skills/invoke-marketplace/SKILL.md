@@ -10,6 +10,7 @@ It should have the name `invoke-marketplace`. Use the repository root to
 resolve each catalog entry's relative source path.
 
 - Keep all Agentic Auditor workflows in the AA skill and its references.
+  Keep Git workflows, preferences, and pull request skills together in the Git plugin.
   For other independently installable skills, use a plugin with one skill at
   `plugins/<plugin-name>/skills/<skill-name>/SKILL.md`. Match the skill name
   to its directory and keep its scripts and references alongside it.
