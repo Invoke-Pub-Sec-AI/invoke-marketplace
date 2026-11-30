@@ -1,13 +1,13 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "invoke-git-workflows",
-  "version": "0.1.2",
-  "description": "Create focused branches and commits, and review or summarize pull requests.",
+  "version": "0.2.0",
+  "description": "Use when choosing a Git feature branch, splitting work into small commits or pull requests, or reviewing what a branch would submit.",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Git Workflows",
-        "shortDescription": "Branch, commit, review, and summarize",
+        "shortDescription": "Plan branches, commits, and pull requests",
         "category": "Developer Tools"
       }
     }

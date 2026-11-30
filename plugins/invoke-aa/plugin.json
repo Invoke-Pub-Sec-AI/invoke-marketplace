@@ -1,13 +1,13 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "invoke-aa",
-  "version": "0.1.0",
-  "description": "Project navigation and research worker guidance for Agentic Auditor.",
+  "version": "0.2.0",
+  "description": "Route Agentic Auditor (AA) tasks to the PBC workbench, research worker, SME review app, or Lab. Use when reviewing a returned package, changing a project workflow, or identifying the worker version.",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Agentic Auditor",
-        "shortDescription": "Navigate Agentic Auditor and its research workflows",
+        "shortDescription": "Navigate the Agentic Auditor project",
         "category": "Developer Tools"
       }
     }

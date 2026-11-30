@@ -17,7 +17,7 @@ Match the artifact in the request to its owner. Read the instructions in the sel
 
 ## Identify the research worker
 
-The current **PDF worker** has `src/agents.py`, `src/pii_worker.py`, `src/summarize.py` and `src/metadata.py`. It renders completed PBC and KSD results as PDFs. PBC processing is name-only. KSD summaries receive cleanup and source-aware final review, and document evidence also feeds private metadata research. Completed PDFs, failed candidates, the metadata catalog and optional review records have separate destinations. See [research operations](../aa-research-operations/SKILL.md) for discovery, verification and safe startup. The root launcher can install dependencies and start a run if invoked for help.
+The current **PDF worker** has `src/agents.py`, `src/pii_worker.py`, `src/summarize.py` and `src/metadata.py`. It renders completed PBC and KSD results as PDFs. PBC processing is name-only. KSD summaries receive cleanup and source-aware final review, and document evidence also feeds private metadata research. Completed PDFs, failed candidates, the metadata catalog and optional review records have separate destinations. See the standalone AA Research Operations skill for discovery, verification and safe startup. The root launcher can install dependencies and start a run if invoked for help.
 
 The **legacy graph worker** has `src/cli.py`, `src/sources.py`, and `src/research_release.py`. Read the parser and configuration in the exact packaged revision. Revisions share these modules and can differ in settings, flags and return formats. Use its specialist skills for graph artifacts:
 

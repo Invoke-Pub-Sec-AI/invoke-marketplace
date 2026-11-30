@@ -17,10 +17,34 @@
       "category": "Developer Tools"
     },
     {
+      "name": "invoke-codex-pr-review",
+      "source": {
+        "source": "local",
+        "path": "./plugins/invoke-codex-pr-review"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
       "name": "invoke-git-workflows",
       "source": {
         "source": "local",
         "path": "./plugins/invoke-git-workflows"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "invoke-summarize-pull-request",
+      "source": {
+        "source": "local",
+        "path": "./plugins/invoke-summarize-pull-request"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -41,10 +65,82 @@
       "category": "Productivity"
     },
     {
+      "name": "invoke-aa-adversarial-review",
+      "source": {
+        "source": "local",
+        "path": "./plugins/invoke-aa-adversarial-review"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "invoke-aa-disclosure-review",
+      "source": {
+        "source": "local",
+        "path": "./plugins/invoke-aa-disclosure-review"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "invoke-aa-evidence-intake",
+      "source": {
+        "source": "local",
+        "path": "./plugins/invoke-aa-evidence-intake"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "invoke-aa-metadata-extraction",
+      "source": {
+        "source": "local",
+        "path": "./plugins/invoke-aa-metadata-extraction"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
       "name": "invoke-aa",
       "source": {
         "source": "local",
         "path": "./plugins/invoke-aa"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "invoke-aa-research-operations",
+      "source": {
+        "source": "local",
+        "path": "./plugins/invoke-aa-research-operations"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "invoke-aa-summary-release",
+      "source": {
+        "source": "local",
+        "path": "./plugins/invoke-aa-summary-release"
       },
       "policy": {
         "installation": "AVAILABLE",

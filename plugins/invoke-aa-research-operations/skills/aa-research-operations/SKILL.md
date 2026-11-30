@@ -9,7 +9,7 @@ Operate the Python worker while preserving its reviewed input snapshot, durable 
 
 ## Check the worker version
 
-Use the parser, settings, and artifact contracts from the exact legacy revision selected for the task. Read `main.py` and `src/cli.py` as source before running commands. A checkout with the current PDF modules uses the path below. JavaScript, shell and notebook wrappers do not establish the worker version. See [AA project](../aa-project/SKILL.md) for routing.
+Use the parser, settings, and artifact contracts from the exact legacy revision selected for the task. Read `main.py` and `src/cli.py` as source before running commands. A checkout with the current PDF modules uses the path below. JavaScript, shell and notebook wrappers do not establish the worker version. See the standalone Agentic Auditor skill for routing.
 
 ## Current PDF worker
 

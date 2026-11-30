@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "invoke-aa-research-operations",
+  "version": "0.1.0",
+  "description": "Identify, set up and diagnose the current AA PDF worker or the legacy PBC/KSD graph worker in its approved target environment.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "AA Research Operations",
+        "shortDescription": "AA Research Operations",
+        "category": "Developer Tools"
+      }
+    }
+  }
+}

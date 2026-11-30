@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "invoke-aa-adversarial-review",
+  "version": "0.1.0",
+  "description": "Challenge claims and orchestration plans in the legacy AA PBC/KSD graph worker using independent evidence, coverage checks, and recorded objections.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "AA Adversarial Review",
+        "shortDescription": "AA Adversarial Review",
+        "category": "Developer Tools"
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "invoke-aa-summary-release",
+  "version": "0.1.0",
+  "description": "Prepare, validate, pack, or unpack a legacy AA graph worker summary under its reviewed JSON return contract and exact-byte authorization.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "AA Summary Release",
+        "shortDescription": "AA Summary Release",
+        "category": "Developer Tools"
+      }
+    }
+  }
+}
