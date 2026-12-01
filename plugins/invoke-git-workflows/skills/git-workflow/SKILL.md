@@ -7,9 +7,9 @@ description: Use when planning a feature branch, making small commits, or review
 
 ## Start from the intended base
 
-Read the repository's contribution guidance and inspect `git status --short --branch`. Use the requested base or the repository's integration branch. If an existing task branch already targets that base, continue there. Otherwise create a short, descriptive feature branch with `git switch -c <feature> <base>`. Use the repository or user's branch naming convention.
+Read the repository's contribution guidance and inspect `git status --short --branch`. Use the requested base or the repository's integration branch. If an existing task branch already targets that base, continue there. For new work, use `feature/<feature-name>` for a feature or `bugfix/<name>` for a standalone fix. Choose a short, hyphenated name, such as `feature/invoice-export` or `bugfix/empty-invoice-total`. Create it with `git switch -c <branch> <base>`.
 
-Inspect existing changes with `git diff` and `git diff --cached`. If unrelated changes are already staged or the working edits would overlap, use `git worktree add -b <feature> <new-directory> <base>` to start in a separate checkout. The new worktree has its own index, so committing there preserves the user's staged changes and working files.
+Inspect existing changes with `git diff` and `git diff --cached`. If unrelated changes are already staged or the working edits would overlap, use `git worktree add -b <branch> <new-directory> <base>` to start in a separate checkout. The new worktree has its own index, so committing there preserves the user's staged changes and working files.
 
 ## Choose a reviewable unit
 
@@ -24,4 +24,4 @@ When committing is in scope, commit as soon as each small, coherent step works. 
 - Stage the intended files or use `git add -p` for mixed changes. Inspect `git diff --cached` and `git diff --cached --check` before committing. Leave unrelated staged work for its owner.
 - Run the checks that exercise the changed behavior. When committing is in scope, use a message that states the outcome. Confirm the result with `git show --stat HEAD` and `git status --short`.
 - Before proposing a PR, inspect `git log --oneline <base>..HEAD` and `git diff <base>...HEAD`. The three-dot diff compares the branch with its merge base. Check staged, unstaged, and untracked work separately because the branch diff only shows commits.
-- Describe the purpose, observable change, checks actually run, and any prerequisite PR. For local-only work, prepare the description from local refs. When asked to publish, use `git` for the push and `gh pr create --base <base> --head <feature> --body-file <file>` for the PR.
+- Describe the purpose, observable change, checks actually run, and any prerequisite PR. For local-only work, prepare the description from local refs. When asked to publish, use `git` for the push and `gh pr create --base <base> --head <branch> --body-file <file>` for the PR.
