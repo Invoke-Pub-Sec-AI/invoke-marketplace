@@ -1,6 +1,6 @@
 ---
 name: git-workflow
-description: Use when choosing a Git feature branch, splitting work into small commits or pull requests, or reviewing what a branch would submit.
+description: Use when planning a feature branch, making small commits, or reviewing whether a pull request has a single, easy-to-verify purpose.
 ---
 
 # Feature branches, commits, and pull requests
@@ -13,9 +13,11 @@ Inspect existing changes with `git diff` and `git diff --cached`. If unrelated c
 
 ## Choose a reviewable unit
 
-Aim for one behavior change per PR. Keep its implementation, regression test, and any documentation needed to use it together. A small PR is one a reviewer can understand, verify, and merge independently. Split an unrelated cleanup onto its own branch. If a change must build on an unmerged prerequisite, branch from that prerequisite, target it as the PR base, and identify the dependency in the description.
+Prefer small feature PRs. Give each PR one outcome a reviewer can understand, verify, and merge independently. Keep the implementation, regression tests, and relevant documentation together. Keep fixes to the feature on the same PR, including defects found during review. Put unrelated fixes or cleanup in separate PRs. If a change must build on an unmerged prerequisite, branch from that prerequisite, target it as the PR base, and identify the dependency in the description.
 
-Within the branch, make each commit one coherent step. For example, a behavior-preserving refactor and a feature that uses it can be two commits in one PR. Keep a fix and its regression test together when they explain each other. Avoid slicing a change by file count or leaving intermediate commits broken.
+Judge scope by the decisions a reviewer needs to make. Replacing the same outdated word across 80 help pages can be one commit in one PR if every replacement follows the same rule. State the rule in the PR and check for missed or unintended replacements. A separate change to what the instructions tell readers to do deserves its own review.
+
+When committing is in scope, commit as soon as each small, coherent step works. A feature PR can have several commits. For example, first extract an existing formatter without changing its output, then add the requested format with its tests, then document the new format. Each commit should make sense on its own and leave the branch working.
 
 ## Stage, verify, and review
 
